@@ -1,0 +1,15 @@
+<div class="papers">
+  {% assign papers = site.publications | sort: 'date' | reverse %}
+  {% assign level = 'h2' %}
+  {% if page.layout == 'home' %}{% assign level = 'h3' %}{% endif %}
+  {% for paper in papers limit:include.count %}
+    <article class="paper">
+      <time datetime="{{ paper.date | date: '%Y-%m-%d' }}">{{ paper.date | date: "%Y" }}</time>
+      <div>
+        <{{ level }}><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a></{{ level }}>
+        <p>{{ paper.venue }}</p>
+      </div>
+      {% if paper.paperurl %}<a class="text-link" href="{{ paper.paperurl }}" aria-label="DOI for {{ paper.title | escape }}">DOI {% include icon.html name="external" %}</a>{% endif %}
+    </article>
+  {% endfor %}
+</div>

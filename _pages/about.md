@@ -1,14 +1,15 @@
 ---
+layout: home
 permalink: /
 title: "About Me"
-author_profile: true
+description: "Leihan Wang is an undergraduate researcher at the University at Buffalo studying AI systems and multimodal intelligence."
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am an undergraduate student in **Computer Science at the University at Buffalo (UB), SUNY**. My research interests lie broadly in **AI systems and multimodal intelligence**, with a particular focus on **LLM optimization and alignment, augmented reality, world models, efficient on-device AI, and federated learning**.
+I study **computer science at the University at Buffalo, SUNY**, where I work in the NEMO Lab. I began my undergraduate studies in artificial intelligence at Hohai University before transferring to UB.
 
-My research explores how intelligent models can be made more efficient, adaptive, and reliable in real-world environments. I work on problems including **LLM-driven program synthesis and prompt optimization, multimodal and foundation-model alignment, audio-visual reasoning for AR systems, world-model-based intelligence, and efficient LLM inference on mobile NPUs**. I am also interested in robust learning under heterogeneous and decentralized settings, including federated learning across diverse data and model distributions.
+I study how to help language models write better code and run efficiently on mobile neural processing units (NPUs). I also explore how models combine sound and vision in augmented reality, and how devices can learn together when their data and models differ.
 
-I began my undergraduate studies in **Artificial Intelligence at Hohai University** before transferring to **UB** to continue my undergraduate education in Computer Science. Across my research, I am particularly interested in connecting advances in foundation models with efficient systems and multimodal interaction, from large-scale model optimization to intelligent computing on mobile and AR platforms.
+My broader interests include prompt optimization, foundation model alignment, world models, and federated learning.

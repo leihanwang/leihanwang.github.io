@@ -1,14 +1,10 @@
 ---
-layout: archive
+layout: listing
 title: "Publications"
 permalink: /publications/
-author_profile: true
 ---
 
 {% if site.author.googlescholar %}
-<p>You can also find my publications on <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener">Google Scholar</a>.</p>
+  <a class="text-link" href="{{ site.author.googlescholar | escape }}">{% include icon.html name="scholar" %} Google Scholar {% include icon.html name="external" %}</a>
 {% endif %}
-
-<p><a href="https://doi.org/10.1109/BigData66926.2025.11401644" target="_blank" rel="noopener"><strong>FedHAN: Robust Federated Learning Under Model Heterogeneity and Label Noise</strong></a></p>
-
-<p><a href="https://doi.org/10.1007/978-3-032-21171-2_4" target="_blank" rel="noopener"><strong>FedSTAR: A Federated Learning Framework for Reliable Trajectory Prediction Under Spatiotemporal Heterogeneity</strong></a></p>
+{% include papers.html count=site.publications.size %}

@@ -1,36 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
-  <title id="title">LLM Optimization</title>
-  <desc id="desc">A stylized language model optimization diagram.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240">
+  <title>Language model layers</title>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#3f1d5a"/>
+    <radialGradient id="bg">
+      <stop stop-color="#3a101b"/>
+      <stop offset="1" stop-color="#110e13"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r=".85" fill="#a9434e" opacity=".48"/>
+    </pattern>
+    <linearGradient id="edge" x2="1" y2="0">
+      <stop stop-color="#e59a56"/>
+      <stop offset=".45" stop-color="#f83c49"/>
+      <stop offset="1" stop-color="#ad122e"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#f472b6"/>
-      <stop offset="100%" stop-color="#f59e0b"/>
-    </linearGradient>
+    <path id="link" fill="none" d="M0 0 68 0M0 0l68 24M0 0l68 48M0 0l68 72M0 0l68 96M0 0l68 120"/>
+    <g id="edges">
+      <use href="#link"/><use href="#link" y="24" transform="skewY(-19.44)"/>
+      <use href="#link" y="48" transform="skewY(-35.22)"/>
+      <use href="#link" transform="translate(0 120) scale(1 -1)"/>
+      <use href="#link" y="24" transform="translate(0 120) scale(1 -1) skewY(-19.44)"/>
+      <use href="#link" y="48" transform="translate(0 120) scale(1 -1) skewY(-35.22)"/>
+    </g>
+    <g id="neuron">
+      <circle r="6" fill="#170e14" stroke="currentColor" stroke-width="1.5"/>
+      <circle r="2.8" fill="currentColor"/>
+    </g>
+    <g id="column">
+      <use href="#neuron"/><use href="#neuron" y="24"/><use href="#neuron" y="48"/>
+      <use href="#neuron" y="72"/><use href="#neuron" y="96"/><use href="#neuron" y="120"/>
+    </g>
   </defs>
-  <rect width="800" height="500" rx="28" fill="url(#bg)"/>
-  <g fill="#e2e8f0" opacity=".95">
-    <rect x="105" y="115" width="175" height="58" rx="14"/>
-    <rect x="105" y="205" width="240" height="58" rx="14"/>
-    <rect x="105" y="295" width="205" height="58" rx="14"/>
-  </g>
-  <g fill="#334155">
-    <rect x="128" y="135" width="110" height="18" rx="9"/>
-    <rect x="128" y="225" width="160" height="18" rx="9"/>
-    <rect x="128" y="315" width="135" height="18" rx="9"/>
-  </g>
-  <path d="M390 105 C505 105 585 165 585 245 C585 340 500 395 385 395" fill="none" stroke="url(#accent)" stroke-width="18" stroke-linecap="round"/>
-  <path d="M525 340 L615 390 L605 290 Z" fill="#f59e0b"/>
-  <g fill="url(#accent)">
-    <circle cx="430" cy="150" r="24"/>
-    <circle cx="500" cy="215" r="24"/>
-    <circle cx="460" cy="300" r="24"/>
-  </g>
-  <g stroke="#fbcfe8" stroke-width="7" opacity=".9">
-    <line x1="430" y1="150" x2="500" y2="215"/>
-    <line x1="500" y1="215" x2="460" y2="300"/>
+  <path fill="url(#bg)" d="M0 0h480v240H0z"/>
+  <path fill="url(#dots)" d="M0 0h480v240H0z"/>
+  <path fill="none" stroke="#98434e" d="M28 32h8m-4-4v8m412-4h8m-4-4v8M28 208h8m-4-4v8m412-4h8m-4-4v8"/>
+  <g transform="translate(104 60) skewY(-6) translate(0 14)">
+    <g stroke="#ff3452" opacity=".5" stroke-width=".8">
+      <use href="#edges"/><use href="#edges" x="68"/><use href="#edges" x="136"/><use href="#edges" x="204"/>
+    </g>
+    <path d="M-40 48H0l68-24 68 48 68-24 68 48h40M-20 96H0l68-72 68 24 68-24 68 72M68 24l68 24 68 48 68-96h20"
+          fill="none" stroke="url(#edge)" stroke-width="2"/>
+    <g color="#ff3247">
+      <use href="#column"/><use href="#column" x="68"/><use href="#column" x="136"/>
+      <use href="#column" x="204"/><use href="#column" x="272"/>
+    </g>
+    <g color="#ffca7d">
+      <use href="#neuron" y="48"/><use href="#neuron" x="68" y="24"/><use href="#neuron" x="136" y="72"/>
+      <use href="#neuron" x="204" y="48"/><use href="#neuron" x="272" y="96"/>
+    </g>
   </g>
 </svg>

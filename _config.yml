@@ -25,11 +25,9 @@ author:
   employer         : "University at Buffalo, SUNY"
   email            : "leihanwa@buffalo.edu"
   googlescholar    : "https://scholar.google.com/citations?user=WZ8MSLYAAAAJ&hl=en"
-  github           : "Dearsisi"
 
   academia         :
   arxiv            :
-  googlescholar    : "https://scholar.google.com/citations?user=WZ8MSLYAAAAJ&hl=en"
   inspire-hep      :
   impactstory      :
   orcid            :
@@ -43,7 +41,7 @@ author:
   bitbucket        :
   codepen          :
   dribbble         :
-  github           : "Dearsisi"
+  github           : "DearSisi"
   kaggle           :
   stackoverflow    :
 
@@ -245,7 +243,7 @@ defaults:
       path: ""
       type: publications
     values:
-      layout: single
+      layout: work
       author_profile: true
       share: true
       comments: true
@@ -253,7 +251,7 @@ defaults:
       path: ""
       type: portfolio
     values:
-      layout: single
+      layout: work
       author_profile: true
       share: true
       comment: true

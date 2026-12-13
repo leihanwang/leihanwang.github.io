@@ -1,26 +1,20 @@
-{% include base_path %}
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><span class="navicon"></span></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' %}selected{% endif %}">
-            <a href="{{ base_path }}/">{{ site.title }}</a>
-          </li>
-          {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-            {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            <li class="masthead__menu-item {% if page.url contains link.url and link.url != '/' %}selected{% endif %}">
-              <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
-            </li>
-          {% endfor %}
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">
+      <img src="{{ '/images/lw.svg' | relative_url }}" alt="" width="54" height="36">
+    </a>
+    <nav class="site-links" aria-label="Main">
+      {% assign current = page.url %}
+      {% if page.collection == 'portfolio' %}
+        {% assign current = '/portfolio/' %}
+      {% elsif page.collection == 'publications' %}
+        {% assign current = '/publications/' %}
+      {% endif %}
+      {% for link in site.data.navigation.main %}
+        <a href="{{ link.url | relative_url }}"{% if current == link.url %} aria-current="{% if page.url == link.url %}page{% else %}location{% endif %}"{% endif %}{% if link.url contains '.pdf' %} class="cv-link"{% endif %}>
+          {{ link.title }}{% if link.url contains '.pdf' %}{% include icon.html name="external" %}{% endif %}
+        </a>
+      {% endfor %}
+    </nav>
   </div>
-</div>
+</header>

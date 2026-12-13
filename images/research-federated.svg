@@ -1,39 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
-  <title id="title">Federated Learning</title>
-  <desc id="desc">A central model connected to distributed devices.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240">
+  <title>Federated learning</title>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#1e293b"/>
-    </linearGradient>
-    <linearGradient id="node" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#22c55e"/>
-    </linearGradient>
+    <radialGradient id="bg">
+      <stop stop-color="#3a101b"/>
+      <stop offset="1" stop-color="#110e13"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r=".85" fill="#a9434e" opacity=".48"/>
+    </pattern>
+    <g id="device" stroke="#ff4051" stroke-width="1.5" stroke-linejoin="round">
+      <path fill="#3b111e" d="m0-26 24 13v26L0 26l-24-13v-26z"/>
+      <path fill="#771528" d="m0 0-24-13L0-26l24 13z"/>
+      <path fill="none" d="M0 26V0M-24-4 0 9l24-13M-24 5 0 18 24 5"/>
+      <path d="m0-19 11 6-11 6-11-6z" fill="#ff4051"/>
+    </g>
+    <path id="bus" d="M-127-54-60-18 0-54l60 36 67-36M-127 54-60 18 0 54l60-36 67 36M-60-18l120 36m-120 0L60-18M0-80V80"/>
   </defs>
-  <rect width="800" height="500" rx="28" fill="url(#bg)"/>
-  <g stroke="#64748b" stroke-width="7" opacity=".8">
-    <line x1="400" y1="250" x2="180" y2="120"/>
-    <line x1="400" y1="250" x2="620" y2="120"/>
-    <line x1="400" y1="250" x2="150" y2="370"/>
-    <line x1="400" y1="250" x2="650" y2="370"/>
-    <line x1="400" y1="250" x2="400" y2="75"/>
+  <path fill="url(#bg)" d="M0 0h480v240H0z"/>
+  <path fill="url(#dots)" d="M0 0h480v240H0z"/>
+  <path fill="none" stroke="#98434e" d="M28 32h8m-4-4v8m412-4h8m-4-4v8M28 208h8m-4-4v8m412-4h8m-4-4v8"/>
+  <g transform="translate(240 120)">
+    <g fill="none">
+      <path stroke="#77323a" stroke-dasharray="5 5" d="M0-80-127-54v108L0 80l127-26V-54z"/>
+      <use href="#bus" stroke="#781625" stroke-width="6"/>
+      <use href="#bus" stroke="#f3af67" stroke-width="1.4"/>
+    </g>
+    <use href="#device" x="-127" y="-54"/><use href="#device" y="-80"/><use href="#device" x="127" y="-54"/>
+    <use href="#device" x="-127" y="54"/><use href="#device" y="80"/><use href="#device" x="127" y="54"/>
+    <g fill="#ffd483">
+      <circle cx="-60" cy="-18" r="3.5"/><circle cx="60" cy="-18" r="3.5"/>
+      <circle cx="60" cy="18" r="3.5"/><circle cx="-60" cy="18" r="3.5"/>
+    </g>
+    <g stroke-linejoin="round" stroke="#ffc278" stroke-width="2">
+      <path d="M0-43 40-22v44L0 43l-40-21v-44z" fill="#6a1820"/>
+      <path d="m0 0-40-22L0-43l40 21z" fill="#ce452c"/>
+      <path d="M0 43V0L40-22v44z" fill="#37121a"/>
+      <path d="m0-34 21 12L0-10l-21-12z" fill="#ffca73"/>
+    </g>
   </g>
-  <circle cx="400" cy="250" r="78" fill="url(#node)"/>
-  <g fill="#e2e8f0">
-    <rect x="140" y="80" width="80" height="80" rx="16"/>
-    <rect x="580" y="80" width="80" height="80" rx="16"/>
-    <rect x="110" y="330" width="80" height="80" rx="16"/>
-    <rect x="610" y="330" width="80" height="80" rx="16"/>
-    <rect x="360" y="35" width="80" height="80" rx="16"/>
-  </g>
-  <g fill="#0f172a" opacity=".9">
-    <circle cx="180" cy="120" r="16"/>
-    <circle cx="620" cy="120" r="16"/>
-    <circle cx="150" cy="370" r="16"/>
-    <circle cx="650" cy="370" r="16"/>
-    <circle cx="400" cy="75" r="16"/>
-  </g>
-  <path d="M375 218h50a18 18 0 0 1 18 18v28a18 18 0 0 1-18 18h-50a18 18 0 0 1-18-18v-28a18 18 0 0 1 18-18Z" fill="#0f172a"/>
-  <circle cx="385" cy="250" r="8" fill="#e2e8f0"/><circle cx="415" cy="250" r="8" fill="#e2e8f0"/>
 </svg>
