@@ -1,20 +1,36 @@
-<header class="site-header">
-  <div class="wrap header-row">
-    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">
-      <img src="{{ '/images/lw.svg' | relative_url }}" alt="" width="54" height="36">
-    </a>
-    <nav class="site-links" aria-label="Main">
-      {% assign current = page.url %}
-      {% if page.collection == 'portfolio' %}
-        {% assign current = '/portfolio/' %}
-      {% elsif page.collection == 'publications' %}
-        {% assign current = '/publications/' %}
-      {% endif %}
-      {% for link in site.data.navigation.main %}
-        <a href="{{ link.url | relative_url }}"{% if current == link.url %} aria-current="{% if page.url == link.url %}page{% else %}location{% endif %}"{% endif %}{% if link.url contains '.pdf' %} class="cv-link"{% endif %}>
-          {{ link.title }}{% if link.url contains '.pdf' %}{% include icon.html name="external" %}{% endif %}
-        </a>
-      {% endfor %}
-    </nav>
+{% include base_path %}
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <a class="signature" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <button type="button" id="theme-toggle" aria-label="Switch between light and dark themes" title="Switch theme">
+        <i class="fas fa-moon" aria-hidden="true"></i>
+        <i class="fas fa-sun" aria-hidden="true"></i>
+      </button>
+      <nav id="particle-menu" aria-label="Main">
+        <button type="button" id="menu-trigger" aria-label="Navigation menu" aria-expanded="false"
+                aria-controls="menu-links" title="Click for menu · Drag to move" hidden>
+          <canvas aria-hidden="true"></canvas>
+        </button>
+        <ul id="menu-links">
+          {% assign section = page.url %}
+          {% if page.collection == 'portfolio' %}
+            {% assign section = '/portfolio/' %}
+          {% elsif page.collection == 'publications' %}
+            {% assign section = '/publications/' %}
+          {% endif %}
+          {% for link in site.data.navigation.main %}
+            {% if link.url contains 'http' %}
+              {% assign domain = '' %}
+            {% else %}
+              {% assign domain = base_path %}
+            {% endif %}
+            <li>
+              <a href="{{ domain }}{{ link.url }}"{% if link.url == '/portfolio/' %} class="research-link"{% endif %}{% if section == link.url %} aria-current="{% if page.url == link.url %}page{% else %}location{% endif %}"{% endif %}>{{ link.title }}</a>
+            </li>
+          {% endfor %}
+        </ul>
+      </nav>
+    </div>
   </div>
-</header>
+</div>

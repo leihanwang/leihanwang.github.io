@@ -2,8 +2,6 @@
 title: "BODE-GEN: Bayesian Optimization for LLM Code Generation"
 excerpt: "Task-adaptive prompt and exemplar optimization for LLM-driven program synthesis."
 collection: portfolio
-topic: LLM optimization
-diagram: /images/research-llm.svg
 ---
 
 I work on improving **LLM-driven program synthesis** using Bayesian optimization. The project explores how to optimize prompts and demonstrations efficiently rather than running expensive optimization independently for every coding task.

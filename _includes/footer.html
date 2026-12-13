@@ -1,11 +1,5 @@
-<footer class="site-footer">
-  <div class="wrap footer-row">
-    <div>&copy; {{ site.time | date: '%Y' }} {{ site.name }}</div>
-    <a class="footer-email" href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
-    <div class="footer-links">
-      <a href="https://github.com/{{ site.author.github }}">GitHub</a>
-      <a href="{{ site.author.googlescholar | escape }}" aria-label="Google Scholar">Scholar</a>
-      <a href="#top" aria-label="Back to top">{% include icon.html name="up" %}</a>
-    </div>
-  </div>
-</footer>
+<div class="page__footer-copyright">
+  <span>&copy; {{ site.time | date: '%Y' }} {{ site.name }} &middot; Powered by
+    <a href="https://jekyllrb.com">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>
+  </span>
+</div>

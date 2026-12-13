@@ -2,8 +2,6 @@
 title: "Federated Learning under Heterogeneity"
 excerpt: "Reliable federated learning under spatiotemporal, model, and label heterogeneity."
 collection: portfolio
-topic: Federated learning
-diagram: /images/research-federated.svg
 ---
 
 I have worked on federated learning methods for reliable learning across decentralized and heterogeneous clients.

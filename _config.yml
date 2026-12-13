@@ -19,9 +19,9 @@ repository               : "leihanwang/leihanwang.github.io"
 
 # Site Author
 author:
-  avatar           : "leihan-wang-profile.jpg"
+  avatar           :
   name             : "Leihan Wang"
-  bio              : "Research-Track Undergraduate at NEMO lab @ UB"
+  bio              : "Research-Track Undergraduate"
   employer         : "University at Buffalo, SUNY"
   email            : "leihanwa@buffalo.edu"
   googlescholar    : "https://scholar.google.com/citations?user=WZ8MSLYAAAAJ&hl=en"
@@ -158,6 +158,7 @@ exclude:
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor
+  - images/leihan-wang-profile.jpg
   - CHANGELOG
   - Capfile
   - config
@@ -243,7 +244,7 @@ defaults:
       path: ""
       type: publications
     values:
-      layout: work
+      layout: single
       author_profile: true
       share: true
       comments: true
@@ -251,7 +252,7 @@ defaults:
       path: ""
       type: portfolio
     values:
-      layout: work
+      layout: single
       author_profile: true
       share: true
       comment: true

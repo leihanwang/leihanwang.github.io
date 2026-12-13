@@ -1,15 +1,35 @@
 ---
-layout: home
 permalink: /
-title: "About Me"
-description: "Leihan Wang is an undergraduate researcher at the University at Buffalo studying AI systems and multimodal intelligence."
+title: "Biography"
+description: "Leihan Wang studies AI systems and multimodal intelligence at the University at Buffalo."
+author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I study **computer science at the University at Buffalo, SUNY**, where I work in the NEMO Lab. I began my undergraduate studies in artificial intelligence at Hohai University before transferring to UB.
+I’m a computer science undergraduate at the University at Buffalo, SUNY, where I work in the NEMO Lab. My research focuses on AI systems and multimodal intelligence. I study how language models [generate code]({{ '/portfolio/bode-gen/' | relative_url }}) and [run on mobile devices]({{ '/portfolio/mobile-ai-systems/' | relative_url }}), how augmented reality systems combine sound and vision, and how [federated learning]({{ '/portfolio/federated-learning/' | relative_url }}) works across devices with different models and data.
 
-I study how to help language models write better code and run efficiently on mobile neural processing units (NPUs). I also explore how models combine sound and vision in augmented reality, and how devices can learn together when their data and models differ.
-
-My broader interests include prompt optimization, foundation model alignment, world models, and federated learning.
+<div class="bio-columns">
+  <section>
+    <h2>Interests</h2>
+    <ul>
+      <li>LLM optimization and alignment</li>
+      <li>Augmented reality</li>
+      <li>World models</li>
+      <li>On-device AI</li>
+      <li>Federated learning</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Education</h2>
+    <ul class="education">
+      <li><i class="fas fa-graduation-cap" aria-hidden="true"></i>Computer Science
+        <span>University at Buffalo, SUNY</span>
+      </li>
+      <li><i class="fas fa-graduation-cap" aria-hidden="true"></i>Artificial Intelligence
+        <span>Hohai University (before transfer)</span>
+      </li>
+    </ul>
+  </section>
+</div>

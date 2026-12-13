@@ -1,7 +1,73 @@
 ---
-layout: listing
+layout: archive
 title: "Research"
 permalink: /portfolio/
+author_profile: true
 ---
 
-{% include projects.html count=site.portfolio.size %}
+<div class="research-grid">
+  <a class="research-card" href="{{ '/portfolio/federated-learning/' | relative_url }}">
+    <img src="{{ '/images/research-federated.svg' | relative_url }}" alt="">
+    <div class="research-label">Federated Learning</div>
+  </a>
+
+  <a class="research-card" href="{{ '/portfolio/mobile-ai-systems/' | relative_url }}">
+    <img src="{{ '/images/research-npu.svg' | relative_url }}" alt="">
+    <div class="research-label">NPU</div>
+  </a>
+
+  <a class="research-card" href="{{ '/portfolio/bode-gen/' | relative_url }}">
+    <img src="{{ '/images/research-llm.svg' | relative_url }}" alt="">
+    <div class="research-label">LLM Optimization</div>
+  </a>
+</div>
+
+<style>
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 2rem;
+}
+
+.archive .research-card {
+  text-decoration: none;
+  color: var(--global-text-color);
+  text-align: center;
+}
+
+.research-card img {
+  width: 100%;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.archive .research-card:is(:hover, :focus-visible) {
+  color: var(--global-link-color);
+}
+
+.archive .research-card:is(:hover, :focus-visible) img {
+  box-shadow: 0 0 0 1px var(--crimson);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .research-card:is(:hover, :focus-visible) img {
+    transform: translateY(-3px);
+  }
+}
+
+.research-label {
+  margin-top: 14px;
+  font-size: 1rem;
+  font-weight: 550;
+}
+
+@media (max-width: 640px) {
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>

@@ -4,13 +4,12 @@
 
 {% include seo.html %}
 
-{% unless portfolio_page %}
+{% if page.collection == "posts" %}
   <link href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
-{% endunless %}
+{% endif %}
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#09090c">
+<meta name="color-scheme" content="dark light">
 
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3D2XFMS948"></script>
@@ -23,10 +22,17 @@
 
 <script>
   document.documentElement.className = 'js';
+  try {
+    if (localStorage.getItem('theme') === 'light') {
+      document.documentElement.removeAttribute('data-theme');
+    } else {
+      localStorage.setItem('theme', 'dark');
+    }
+  } catch (e) {}
 </script>
 
-{% unless portfolio_page %}
-  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
-{% endunless %}
-<link rel="preload" href="{{ '/assets/fonts/space-grotesk-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/inter-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/merriweather-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/satisfy-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
