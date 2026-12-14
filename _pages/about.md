@@ -17,8 +17,8 @@ Leihan Wang is currently a Research Assistant serving in SRest Lab and NEMO Lab 
       <li>AI4SE</li>
       <li>Agentic Software Testing</li>
       <li>LLM Inference</li>
-      <li>Industry Engineer</li>
-      <li>Federated learning</li>
+      <li>Industrial Engineering</li>
+      <li>Federated Learning</li>
     </ul>
   </section>
   <section>
