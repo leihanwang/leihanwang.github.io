@@ -1,3 +1,4 @@
+
 ---
 layout: archive
 title: "Research"
@@ -6,20 +7,20 @@ author_profile: true
 ---
 
 <div class="research-grid">
-  <a class="research-card" href="{{ '/portfolio/federated-learning/' | relative_url }}">
-    <img src="{{ '/images/research-federated.svg' | relative_url }}" alt="">
+  <div class="research-card">
+    <img src="{{ '/images/research-federated.svg' | relative_url }}" alt="Federated Learning">
     <div class="research-label">Federated Learning</div>
-  </a>
+  </div>
 
-  <a class="research-card" href="{{ '/portfolio/mobile-ai-systems/' | relative_url }}">
-    <img src="{{ '/images/research-npu.svg' | relative_url }}" alt="">
+  <div class="research-card">
+    <img src="{{ '/images/research-npu.svg' | relative_url }}" alt="NPU">
     <div class="research-label">NPU</div>
-  </a>
+  </div>
 
-  <a class="research-card" href="{{ '/portfolio/bode-gen/' | relative_url }}">
-    <img src="{{ '/images/research-llm.svg' | relative_url }}" alt="">
+  <div class="research-card">
+    <img src="{{ '/images/research-llm.svg' | relative_url }}" alt="LLM Optimization">
     <div class="research-label">LLM Optimization</div>
-  </a>
+  </div>
 </div>
 
 <style>
@@ -31,9 +32,11 @@ author_profile: true
 }
 
 .archive .research-card {
-  text-decoration: none;
   color: var(--global-text-color);
   text-align: center;
+  cursor: default;
+  transition: transform 0.3s cubic-bezier(0.2, 0.75, 0.3, 1),
+              color 0.3s ease;
 }
 
 .research-card img {
@@ -42,20 +45,30 @@ author_profile: true
   object-fit: cover;
   border-radius: 8px;
   display: block;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.3s cubic-bezier(0.2, 0.75, 0.3, 1),
+              box-shadow 0.3s ease;
 }
 
-.archive .research-card:is(:hover, :focus-visible) {
+/* Hover text color */
+.archive .research-card:hover {
   color: var(--global-link-color);
 }
 
-.archive .research-card:is(:hover, :focus-visible) img {
-  box-shadow: 0 0 0 1px var(--crimson);
+/* Hover border and shadow */
+.archive .research-card:hover img {
+  box-shadow:
+    0 0 0 1px var(--crimson),
+    0 12px 24px rgba(0, 0, 0, 0.20);
 }
 
+/* Floating animation */
 @media (prefers-reduced-motion: no-preference) {
-  .research-card:is(:hover, :focus-visible) img {
-    transform: translateY(-3px);
+  .archive .research-card:hover {
+    transform: translateY(-8px);
+  }
+
+  .archive .research-card:hover img {
+    transform: scale(1.035);
   }
 }
 
