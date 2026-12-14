@@ -8,27 +8,24 @@ redirect_from:
   - /about.html
 ---
 
-I’m a computer science undergraduate at the University at Buffalo, SUNY, where I work in the NEMO Lab. My research focuses on AI systems and multimodal intelligence. I study how language models [generate code]({{ '/portfolio/bode-gen/' | relative_url }}) and [run on mobile devices]({{ '/portfolio/mobile-ai-systems/' | relative_url }}), how augmented reality systems combine sound and vision, and how [federated learning]({{ '/portfolio/federated-learning/' | relative_url }}) works across devices with different models and data.
+Leihan Wang is currently a Research Assistant serving in SRest Lab and NEMO Lab at University at Buffalo, SUNY. He pays attention to Autonomous Testing Agents and Efficient Embodied AI Systems.
 
 <div class="bio-columns">
   <section>
     <h2>Interests</h2>
     <ul>
-      <li>LLM optimization and alignment</li>
-      <li>Augmented reality</li>
-      <li>World models</li>
-      <li>On-device AI</li>
+      <li>AI4SE</li>
+      <li>Agentic Software Testing</li>
+      <li>LLM Inference</li>
+      <li>Industry Engineer</li>
       <li>Federated learning</li>
     </ul>
   </section>
   <section>
     <h2>Education</h2>
     <ul class="education">
-      <li><i class="fas fa-graduation-cap" aria-hidden="true"></i>Computer Science
+      <li><i class="fas fa-graduation-cap" aria-hidden="true"></i>Computer Science B.S.
         <span>University at Buffalo, SUNY</span>
-      </li>
-      <li><i class="fas fa-graduation-cap" aria-hidden="true"></i>Artificial Intelligence
-        <span>Hohai University (before transfer)</span>
       </li>
     </ul>
   </section>
