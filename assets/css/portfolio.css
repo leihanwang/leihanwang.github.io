@@ -131,11 +131,19 @@ strong { font-weight: 600; }
   transition: background-color .18s, box-shadow .18s;
 }
 #menu-trigger.floating, #menu-trigger[aria-expanded="true"] {
-  background: var(--bar);
-  box-shadow: 0 4px 20px #0003, 0 0 0 1px var(--global-border-color);
+  background: transparent;
+  box-shadow: none;
+  border: none;
 }
 #menu-trigger:active { cursor: grabbing; }
-#menu-trigger canvas { display: block; width: 100%; height: 100%; pointer-events: none; }
+#menu-trigger canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  transform: scale(1.7);
+  transform-origin: center;
+}
 #menu-trigger:is(:hover, :focus-visible) canvas { filter: drop-shadow(0 0 5px #ea2a484d); }
 #menu-links a {
   display: block;
