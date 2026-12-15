@@ -6,8 +6,8 @@
 
 <div itemscope itemtype="http://schema.org/Person">
 
-  {% if author.avatar %}
-    {% assign avatar = author.avatar %}
+  {% assign avatar = page.avatar | default: author.avatar %}
+  {% if avatar %}
     {% unless avatar contains '://' %}
       {% assign avatar = avatar | prepend: '/images/' | relative_url %}
     {% endunless %}

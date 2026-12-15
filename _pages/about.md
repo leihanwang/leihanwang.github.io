@@ -3,6 +3,7 @@ permalink: /
 title: "Biography"
 description: "Leihan Wang studies AI systems and multimodal intelligence at the University at Buffalo."
 author_profile: true
+avatar: "biography.webp"
 redirect_from:
   - /about/
   - /about.html
