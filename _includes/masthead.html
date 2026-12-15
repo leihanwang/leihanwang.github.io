@@ -2,7 +2,10 @@
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <a class="signature" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <a class="home-mark" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }} home">
+        <img src="{{ '/images/mark-smile.webp' | relative_url }}" width="240" height="240" alt="">
+        <img src="{{ '/images/mark-glance.webp' | relative_url }}" width="240" height="240" alt="">
+      </a>
       <button type="button" id="theme-toggle" aria-label="Switch between light and dark themes" title="Switch theme">
         <i class="fas fa-moon" aria-hidden="true"></i>
         <i class="fas fa-sun" aria-hidden="true"></i>

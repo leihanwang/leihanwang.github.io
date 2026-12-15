@@ -1,9 +1,4 @@
 @font-face {
-  font-family: Satisfy;
-  src: url("../fonts/satisfy-latin.woff2") format("woff2");
-  font-display: swap;
-}
-@font-face {
   font-family: Merriweather;
   src: url("../fonts/merriweather-latin.woff2") format("woff2");
   font-weight: 300 900;
@@ -89,14 +84,23 @@ strong { font-weight: 600; }
 }
 .masthead { background: var(--bar); box-shadow: 0 2px 8px #10090d12; animation: none; }
 .masthead__menu { display: flex; align-items: center; gap: 18px; min-height: var(--bar-height); }
-.signature {
+.home-mark {
+  display: grid;
+  width: calc(var(--bar-height) - 12px);
+  aspect-ratio: 1;
   margin-right: auto;
-  font: 400 clamp(32px, 2.55vw, 46px)/1.2 Satisfy, cursive;
-  color: var(--heading);
-  white-space: nowrap;
-  text-decoration: none;
+  border-radius: 50%;
 }
-.masthead .signature:hover { color: var(--rose); text-decoration: none; }
+.home-mark img {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: auto;
+  transition: opacity .14s ease-out;
+}
+html[data-theme="dark"] .home-mark { filter: drop-shadow(0 0 1px #f2c68fcc); }
+.home-mark img:last-child,
+.home-mark:is(:hover, :focus-visible, :active) img:first-child { opacity: 0; }
+.home-mark:is(:hover, :focus-visible, :active) img:last-child { opacity: 1; }
 #theme-toggle, #menu-trigger {
   width: 44px;
   height: 44px;
@@ -339,7 +343,6 @@ strong { font-weight: 600; }
 @media (max-width: 740px) {
   html:root { --measure: calc(100% - 42px); --bar-height: 70px; }
   .masthead__menu { gap: 8px; }
-  .signature { font-size: clamp(26px, 8vw, 34px); }
   body { font-size: 16px; }
   #main { margin-block: 32px; }
   .sidebar { margin-bottom: 25px; }
