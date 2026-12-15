@@ -98,9 +98,8 @@ strong { font-weight: 600; }
   transition: opacity .14s ease-out;
 }
 html[data-theme="dark"] .home-mark { filter: drop-shadow(0 0 1px #f2c68fcc); }
-.home-mark img:last-child,
-.home-mark:is(:hover, :focus-visible, :active) img:first-child { opacity: 0; }
-.home-mark:is(:hover, :focus-visible, :active) img:last-child { opacity: 1; }
+html[data-theme="dark"] .home-mark img:last-child,
+html:not([data-theme="dark"]) .home-mark img:first-child { opacity: 0; }
 #theme-toggle, #menu-trigger {
   width: 44px;
   height: 44px;
