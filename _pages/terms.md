@@ -40,4 +40,10 @@ If you wish to disable cookies, you may do so through your web browser options. 
 
 #### Google Analytics
 
-Google Analytics is a web analytics tool I use to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. You can read [Google Analytics Privacy Policy](https://www.google.com/analytics/learn/privacy.html).
+This site loads Google Analytics only after the regional check allows access. The access restriction page does not load Analytics. Google Analytics uses cookies and browser identifiers to measure visits and repeat visits. Reports can include approximate location, device type, pages viewed, referral sources, campaign labels and how a page was opened.
+
+I measure time with the page visible, scrolling, sections in view, navigation, menu and theme controls, and clicks on the email, CV and external links. A click does not tell me whether a message was sent or a download finished. The email event sends a fixed label without the email address or message.
+
+Page reports use the published page path, selected campaign labels, the referring site's origin and, for known pages on this site, the previous page path. This site has no search function. It removes unused search parameters from the address bar before Analytics loads so they do not appear as searches.
+
+Read [how Google uses data from sites that use its services](https://policies.google.com/technologies/partner-sites) or learn about the [Google Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout).

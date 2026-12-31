@@ -2,7 +2,7 @@
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <a class="home-mark" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }} home">
+      <a id="nav_logo" class="home-mark" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }} home">
         <img src="{{ '/images/mark-smile.webp' | relative_url }}" width="240" height="240" alt="">
         <img src="{{ '/images/mark-glance.webp' | relative_url }}" width="240" height="240" alt="">
       </a>
@@ -29,7 +29,7 @@
               {% assign domain = base_path %}
             {% endif %}
             <li>
-              <a href="{{ domain }}{{ link.url }}"{% if link.url == '/portfolio/' %} class="research-link"{% endif %}{% if section == link.url %} aria-current="{% if page.url == link.url %}page{% else %}location{% endif %}"{% endif %}>{{ link.title }}</a>
+              <a id="nav_{{ link.title | slugify }}" href="{{ domain }}{{ link.url }}"{% if link.url == '/portfolio/' %} class="research-link"{% endif %}{% if section == link.url %} aria-current="{% if page.url == link.url %}page{% else %}location{% endif %}"{% endif %}>{{ link.title }}</a>
             </li>
           {% endfor %}
         </ul>

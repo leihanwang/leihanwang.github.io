@@ -17,15 +17,11 @@
 <script>
   window.siteAccess.then(allowed => {
     if (!allowed) return;
-    const id = 'G-3D2XFMS948';
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag('js', new Date());
-    window.gtag('config', id);
-    const tag = document.createElement('script');
-    tag.async = true;
-    tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
-    document.head.appendChild(tag);
+    const tracker = document.createElement('script');
+    tracker.dataset.measurementId = 'G-3D2XFMS948';
+    tracker.dataset.page = {{ page.url | relative_url | jsonify }};
+    tracker.src = "{{ '/assets/js/site-analytics.js' | relative_url }}";
+    document.head.appendChild(tracker);
   });
 </script>
 
