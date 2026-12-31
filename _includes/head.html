@@ -2,6 +2,8 @@
 
 <meta charset="utf-8">
 
+{% include region-access.html %}
+
 {% include seo.html %}
 
 {% if page.collection == "posts" %}
@@ -12,12 +14,19 @@
 <meta name="color-scheme" content="dark light">
 
 <!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-3D2XFMS948"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-3D2XFMS948');
+  window.siteAccess.then(allowed => {
+    if (!allowed) return;
+    const id = 'G-3D2XFMS948';
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', id);
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.appendChild(tag);
+  });
 </script>
 
 <script>

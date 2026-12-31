@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Access restricted</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      font: 1rem/1.6 system-ui, sans-serif;
+      color: #312e30;
+      background: #fffdfd;
+    }
+    main { margin: 2rem; max-width: 32rem; }
+    h1 { font: bold clamp(1.8rem, 6vw, 2.5rem)/1.2 Georgia, serif; }
+    h1::before { content: ""; display: block; width: 2.5rem; height: 3px; margin-bottom: 1rem; background: #b31d3c; }
+    p { margin: .5rem 0; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #eae7e8; background: #151518; }
+      h1::before { background: #ff6478; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Access restricted</h1>
+    <p>This website is unavailable in your region.</p>
+    <p lang="zh-Hans">你所在的地区暂时无法访问此网站。</p>
+  </main>
+</body>
+</html>

@@ -1,7 +1,7 @@
 ---
 permalink: /terms/
 title: "Terms and Privacy Policy"
-modified: 2016-06-06
+modified: 2026-12-31
 ---
 
 {% include base_path %}
@@ -12,6 +12,10 @@ modified: 2016-06-06
 The privacy of my visitors is extremely important. This Privacy Policy outlines the types of personal information that is received and collected and how it is used.
 
 First and foremost, I will never share your email address or any other personal information to anyone without your direct consent.
+
+### Regional access
+
+Your browser contacts [GeoJS](https://www.geojs.io/privacy/) to determine the country associated with your public IP address. The request omits cookies and the referring page URL. This check saves only the access decision and its expiration time in your browser's session storage. The decision is reused for five minutes.
 
 ### Log Files
 
